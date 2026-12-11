@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First King</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hud"></div>
+    <div id="pawnPanel"></div>
+    <div id="systemWindow"></div>
+    <div id="startScreen">
+        <h1>FIRST KING</h1>
+        <button id="reincarnateBtn">REINCARNATE</button>
+    </div>
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="splashScreen" style="position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:1000;color:#fff;font-family:monospace;">
+        <h1 style="margin:0;font-size:48px;">NEP</h1>
+        <p style="margin:5px 0 20px;">A Colony Sim Prequel</p>
+        <div id="splashButtons" style="display:flex;gap:12px;">
+            <button id="btnReincarnate" class="splash-btn" style="padding:10px 20px;background:#c00;color:#fff;border:1px solid #fff;border-radius:6px;cursor:pointer;font-size:14px;">REINCARNATE</button>
+            <button id="btnContinue" class="splash-btn" style="padding:10px 20px;background:#0c0;color:#fff;border:1px solid #fff;border-radius:6px;cursor:pointer;font-size:14px;">CONTINUE</button>
+            <button id="btnNewWorld" class="splash-btn" style="padding:10px 20px;background:#00c;color:#fff;border:1px solid #fff;border-radius:6px;cursor:pointer;font-size:14px;">NEW WORLD</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
